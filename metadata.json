@@ -1,0 +1,6 @@
+{
+  "name": "AquaNiti",
+  "description": "Cross-platform mobile-first community water monitoring, household registry, citizen grievance resolution, and multilingual AI auditing platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
